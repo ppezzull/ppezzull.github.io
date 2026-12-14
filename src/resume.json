@@ -6,7 +6,8 @@
     "name": "Pietro Jairo Pezzullo",
     "label": "Full-stack & AI engineer",
     "image": "https://github.com/ppezzull.png",
-    "summary": "Full-stack & AI engineer delivering production systems end to end: TypeScript and Next.js apps, LLM integrations for agents, RAG and gateways, and self-hosted infrastructure with 40+ services on a GPU fleet. Currently also an AI educator in Italian schools within the STEM-IA program. Computer science graduate of 42 Roma Luiss; prize winner at ETHGlobal hackathons. Trilingual professional combining technical depth with collaborative teamwork. Available full-time from November 2026.",
+    "url": "https://ppezzull.github.io",
+    "summary": "Full-stack and AI engineer shipping production systems end to end. TypeScript and Next.js apps, LLM agents, RAG and gateways, and a self-hosted fleet of about 40 services on GPU hardware. AI educator in Italian schools on the STEM-IA program. Computer science graduate of 42 Roma Luiss, with prizes at ETHGlobal hackathons. Italian and Spanish native, English TOEFL iBT 88. Available full-time, based in Rome and open to remote.",
     "email": "pezzullopietro04@gmail.com",
     "location": {
       "city": "Rome",
@@ -69,63 +70,73 @@
   "skills": [
     {
       "keywords": [
-        "HTML / JSX / TSX",
-        "CSS / Tailwind CSS",
-        "React / Next.js / Vite",
-        "Shadcn / Acernity / Origin UI",
-        "WordPress / CMS"
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "shadcn/ui",
+        "Vite"
       ],
       "name": "Frontend"
     },
     {
       "keywords": [
         "Node.js",
+        "Python",
+        "FastAPI",
         "Rust",
-        "Python / FastAPI",
-        "MongoDB / Postgres",
-        "Supabase / Prisma",
-        "API design (REST/GraphQL)",
-        "SSR (Server-Side Rendering)",
-        "JWTs / Jose"
+        "PostgreSQL",
+        "MongoDB",
+        "Supabase",
+        "Prisma",
+        "REST",
+        "GraphQL",
+        "JWT"
       ],
       "name": "Backend"
     },
     {
       "keywords": [
         "Solidity",
-        "Thirdweb / Privy / Wagmi",
-        "Foundry / Hardhat",
-        "Viem / Ethers.js",
-        "Openzeppelin / Chainlink",
-        "Agent Payment Orchestration"
+        "Foundry",
+        "Hardhat",
+        "Privy",
+        "wagmi",
+        "viem",
+        "ethers.js",
+        "OpenZeppelin",
+        "Chainlink",
+        "Thirdweb"
       ],
       "name": "Blockchain"
     },
     {
       "keywords": [
-        "Alpine / Ubuntu / Debian",
         "Docker",
-        "Self-Hosting / Dokploy Deployments",
-        "VPS Management",
+        "CI/CD",
+        "Git",
+        "GitHub",
         "Cloudflare",
-        "Domain Configuration",
-        "Git / GitHub",
-        "CI/CD"
+        "Dokploy",
+        "Linux",
+        "AWS"
       ],
-      "name": "Devops"
+      "name": "DevOps"
     },
     {
       "keywords": [
-        "Agent Configuration",
-        "RAG (Retrieval-Augmented Generation)",
-        "AI Proxies / OpenAI-Compatible Gateways",
-        "Langfuse Tracing & Observability",
-        "Gemini API / Vertex AI",
-        "Vercel Gateway",
-        "v0 SDK",
-        "Embeddings",
+        "RAG",
+        "MCP",
         "LangChain",
-        "Prompt Engineering"
+        "Langfuse",
+        "embeddings",
+        "OpenAI-compatible gateways",
+        "Gemini API",
+        "Vertex AI",
+        "Vercel AI Gateway"
       ],
       "name": "AI"
     }
@@ -149,11 +160,11 @@
       "startDate": "2025-07-01",
       "location": "Remote (Italy)",
       "website": "https://craftale.it",
-      "summary": "Freelance developer at Craftale, a web agency run together with another freelancer; own the AI and infrastructure stack end to end alongside full-stack Next.js/Supabase delivery. Part-time alongside full-time roles until October 2026.",
+      "summary": "Freelance developer at Craftale, a web agency run with one other freelancer. Own the AI and infrastructure stack end to end, alongside full-stack Next.js and Supabase delivery. Part-time alongside full-time roles through October 2026.",
       "highlights": [
         "Delivered 8 client projects (Horizon voucher platform, Lime CRM, e-commerce and client sites) plus 5 internal products",
         "Self-hosted LLM stack: LiteLLM OpenAI-compatible gateway, Onyx chat API, and Langfuse observability on every AI call",
-        "CraftLead: agentic lead-hunting platform (4-agent swarm, weighted multi-signal match engine) running the agency's own commission pipeline",
+        "CraftLead: fetches posts from Apify, SerpAPI, the Freelancer API, LinkedIn and Web3.career, scores them on nine signals, and one model writes the report and the bid. Exposed as an MCP server. Runs the agency pipeline",
         "Self-hosted infrastructure on a 3-machine Tailscale fleet: ~40 services in 79 Docker containers on Dokploy with zero public ports via Cloudflare tunnels, handling ~60k HTTP requests/day",
         "CraftHost GPU server serving 29 local models at ~660 LLM requests/day"
       ]
@@ -163,11 +174,11 @@
       "position": "AI Educator",
       "startDate": "2026-10-08",
       "location": "Rome, Italy",
-      "summary": "Design and delivery of AI courses and hands-on labs for public and private schools within bando-funded STEM-IA programs: mindful use of generative AI tools, AI literacy, and related digital skills, for students and school staff across school orders and grades. Currently teaching two courses: AI for STEM subjects and AI for language learning, the latter leveraging native command of Italian and Spanish plus C1 English.",
+      "summary": "Design and teach AI courses and hands-on labs for teachers in public schools, inside funded STEM-IA programs. Topics cover mindful use of generative AI, AI literacy, and related digital skills. Currently teaching AI for STEM subjects and AI for language learning, in native Italian and Spanish plus professional English.",
       "highlights": [
-        "Course design and classroom delivery on generative AI and digital skills for school audiences",
-        "Teaching two courses: AI for STEM and AI for languages",
-        "Training covers EU AI Act literacy obligations and GDPR in education, alongside critical evaluation of generative AI"
+        "Design and deliver classroom courses on generative AI and digital skills for teachers",
+        "Teach two live courses, AI for STEM subjects and AI for language learning",
+        "Cover EU AI Act literacy duties, GDPR in education, and critical evaluation of generative AI tools"
       ]
     },
     {
@@ -179,11 +190,9 @@
       "website": "https://moodglobalservices.com/",
       "summary": "Backend and AI specialist across two products: SiteLab, an AI website-generation platform (led development and product design), and the AI layer of a client platform (conversational agent, search, multilingual support). Joined after winning the Chainlink prize at the Naples web3 hackathon with the Napul.ETH team.",
       "highlights": [
-        "Built a pre-sales conversational agent for a major Italian ticketing company as sole AI engineer, end to end: MCP server on AWS ECS Fargate, multilingual intent gating EN/IT/FR/ES, read-only tools over catalogue and quote engine, human escalation loop, never touching orders or payments",
-        "Led development and product design of SiteLab, an AI website-generation platform: typed schemas, provider-agnostic LLM routing, delta-prompt edits, automated Vercel deploys",
-        "Built an AI-powered conversational agent with search, ranking, and four-language support",
-        "MCP server exposing a controlled tool surface to LLM agents over backend services",
-        "Chat app in Next.js 16 / React 19 with streaming responses, hardened by red-team testing and CI smoke suites"
+        "Built the pre-sales conversational agent for a major Italian ticketing company as sole AI engineer. MCP server on AWS ECS Fargate, intent gating in English, Italian, French and Spanish, read-only tools over the catalogue and quote engine, and a human escalation loop that never touches orders or payments",
+        "Led development and product design of SiteLab, an AI website-generation platform: typed schemas, provider-agnostic LLM routing, delta-prompt edits, automated Vercel deploys, and a judge model that validates LLM choices such as photo fit before they enter the build",
+        "Shipped a Next.js 16 and React 19 chat app with streaming responses, hardened by red-team testing and CI smoke suites"
       ]
     },
     {
@@ -209,12 +218,10 @@
       "startDate": "2024-11-01",
       "endDate": "2025-06-01",
       "highlights": [
-        "REST API development and integration using NestJS and Postman",
-        "PostgreSQL database schema design with Supabase",
-        "Expo for mobile app development and deeplinking flows with Microsoft Azure",
-        "Server-side rendering (SSR) with Next.js for better UX and SEO",
-        "Query generated types for type-safe database interactions",
-        "Shadcn UI integration with Next.js for frontend components"
+        "Built and integrated REST APIs in NestJS, with contract checks in Postman",
+        "Designed PostgreSQL schemas on Supabase and used generated types for type-safe queries",
+        "Shipped Expo mobile screens and Microsoft Azure deeplink flows",
+        "Added Next.js server-rendered pages for UX and SEO, and integrated shadcn/ui on the frontend"
       ]
     }
   ],
@@ -224,6 +231,7 @@
       "startDate": "2025-10-02",
       "description": "Multi-tenant AI platform turning client intake into a deployed Next.js site. Evolved from a Vercel + v0-SDK prototype into a production pnpm monorepo SaaS, then migrated its generation engine to Claude managed agents: MCP tools and a working website-generation pipeline driven by Claude Code managed agents.",
       "highlights": [
+        "Judge model checks LLM choices such as photo fit before they enter the build",
         "Migration to Claude managed agents: custom MCP server plus a working website-generation pipeline running on Claude Code managed agents",
         "Next.js 16, React 19, TypeScript strict, Tailwind 4, Vitest, 6-gate CI",
         "9+ durable workflows on Workflow DevKit: questionnaire -> RAG brief -> wireframes -> Next.js via V0 SDK -> preview -> publish",
@@ -253,12 +261,12 @@
     {
       "name": "CraftLead",
       "startDate": "2026-04-25",
-      "description": "AI-powered lead-intelligence platform for the Craftale web agency. Aggregates freelance and web-dev project postings across platforms (Upwork, Freelancer, Web3.career), scores them against a capability taxonomy, and drafts personalized outreach through an autonomous 4-agent swarm.",
+      "description": "Lead pipeline for the Craftale web agency. Fetches freelance and web-dev posts from Apify, SerpAPI, the Freelancer API, LinkedIn and Web3.career, scores them on nine signals, and one model writes the report and the proposal.",
       "highlights": [
-        "4-agent swarm (Planner -> Researcher -> Critic -> Executor) with a confidence-gated feedback loop",
-        "Multi-source lead aggregation (Upwork, Freelancer, Web3.career via Apify, SerpAPI and RapidAPI adapters) scored by a weighted multi-signal match engine (skills, budget, discipline, role, seniority, freshness)",
+        "Nine-signal match, including skills, budget, role, seniority, freshness and location",
+        "Sources in the current sync: Apify for Upwork and Google Jobs, SerpAPI, the Freelancer API, LinkedIn guest search and Web3.career",
         "OpenClaw agent orchestration over MCP, backed by a self-hosted OpenAI-compatible gateway (Gemma 4 12B)",
-        "Typed inter-agent contract (PlannerTask / ResearchObservation / ExecutorReport) persisted to Supabase, with Langfuse tracing",
+        "Sync, match and proposal generation are MCP tools. The report and the proposal are stored in Supabase",
         "Exposes its SDK as an MCP server so the same tools are callable from Claude, plus a credit system gating premium analysis"
       ],
       "website": "https://ethglobal.com/showcase/craftlead-19qsc"
@@ -278,7 +286,7 @@
       "name": "Langfuse-OpenAI-Proxy",
       "startDate": "2026-05-08",
       "endDate": "2026-09-10",
-      "description": "A reverse proxy and observability gateway between an LLM app and any OpenAI-compatible backend (LiteLLM, vLLM, Ollama): per-request Langfuse tracing with per-project credential routing, zero changes to the calling app. Published on PyPI; deployable as a single Docker container.",
+      "description": "A reverse proxy and observability gateway between an LLM app and any OpenAI-compatible backend (LiteLLM, vLLM, Ollama): per-request Langfuse tracing with per-project credential routing, zero changes to the calling app. Deployable as a single Docker container.",
       "highlights": [
         "Anthropic Messages API shim (/v1/messages) translating Claude's wire format to/from OpenAI, including streaming SSE with thinking/text/tool-use blocks",
         "Deep Ollama reasoning-model support: native `think` routing, JSON-Schema sanitizer for llama.cpp grammars",
@@ -287,6 +295,16 @@
         "Async FastAPI with detached Langfuse flush off the response path, plus real token-usage capture on early teardown"
       ],
       "website": "https://github.com/CraftaleAgency/Langfuse-OpenAI-Proxy"
+    },
+    {
+      "name": "Odysseus MCP bridge & published Claude Code skills",
+      "startDate": "2026-11-24",
+      "description": "Open-source contributions and published developer tools around AI agents: an MCP bridge proposed to Odysseus and two installable Claude Code skills.",
+      "highlights": [
+        "Proposed an MCP bridge to Odysseus, a self-hosted AI workspace with about 96k GitHub stars: 19 tools over chat, email, todos, memory, calendar and documents; PR open upstream, merged on my agency's public fork together with a second fix of mine and two fixes from the agency account",
+        "Two Claude Code skills published on GitHub and installable with one command (npx skills add ppezzull/handoff, ppezzull/use-dockploy-mcp)"
+      ],
+      "website": "https://github.com/odysseus-dev/odysseus/pull/7387"
     },
     {
       "name": "zkMed",
